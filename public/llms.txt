@@ -1,0 +1,18 @@
+# OperLink
+
+> OperLink conecta operadores de maquinaria pesada con empresas que necesitan contratarlos en México, sin intermediarios.
+
+## Qué ofrecemos
+- Para operadores: registro gratuito en menos de 5 minutos, perfil verificado, visibilidad ante empresas que buscan su tipo de maquinaria.
+- Para empresas: búsqueda de operadores por tipo de maquinaria, ubicación y experiencia, con contacto directo.
+
+## Tipos de maquinaria
+Construcción: excavadora, bulldozer, grúa, retroexcavadora.
+Almacén/Logística: montacargas, reach truck.
+Transporte: tractocamión, camión de volteo, pipa.
+
+## Cobertura
+México, a nivel nacional.
+
+## Sitio web
+https://operlink.mx

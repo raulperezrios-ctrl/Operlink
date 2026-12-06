@@ -4,8 +4,8 @@ import LayoutClient from "./layout-client";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "OperLink",
-  description: "Conectamos talento con oportunidades",
+  title: "OperLink | Contrata operadores de maquinaria pesada en México",
+  description: "Encuentra operadores certificados de excavadora, montacargas, grúa y más en toda México. Regístrate gratis o contrata directo, sin intermediarios.",
   icons: {
     icon: '/favicon.png',
   },
@@ -33,6 +33,19 @@ export default function RootLayout({
             gtag('config', 'AW-857113085');
           `}
         </Script>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "EmploymentAgency",
+              "name": "OperLink",
+              "url": "https://operlink.mx",
+              "description": "Plataforma que conecta operadores de maquinaria pesada con empresas que los contratan en México, en construcción, almacén/logística y transporte.",
+              "areaServed": "MX",
+            }),
+          }}
+        />
       </head>
       <body className="min-h-full flex flex-col bg-white">
         <LayoutClient>{children}</LayoutClient>
